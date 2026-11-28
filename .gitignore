@@ -1,0 +1,40 @@
+# Credentials and private sources
+.env
+.env.*
+!.env.example
+practice_key.bin
+*_key.bin
+*.pem
+*.key
+.aws/
+private/
+_private/
+raw/
+source_files/
+attachments/
+# Organizer distribution and original documents
+*.htm
+*.html
+*.pdf
+*.usd
+*.usdz
+*.urdf
+**/env.yaml
+**/report.html
+# Models, videos, events and caches
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+events.out.tfevents*
+*.mp4
+*.mov
+*.avi
+*.webm
+frames/
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/

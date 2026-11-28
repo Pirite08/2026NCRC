@@ -1,0 +1,5 @@
+metric,before_window,after_window,before_mean,after_mean,relative_change_pct,scope,source_id
+xy,7950-7999,8271-8320,0.35728040158748625,0.3230735719203949,-9.574225038681627,training_window_not_frozen_policy_evaluation,TR-GO2-WINDOWS
+yaw,7950-7999,8271-8320,0.4387502145767212,0.38193857312202456,-12.948515936226935,training_window_not_frozen_policy_evaluation,TR-GO2-WINDOWS
+contact,7950-7999,8271-8320,0.03755778111517429,0.025211385786533355,-32.873069073967955,training_window_not_frozen_policy_evaluation,TR-GO2-WINDOWS
+terrain,7950-7999,8271-8320,5.996322393417358,6.1446489906311035,2.47362612418196,training_window_not_frozen_policy_evaluation,TR-GO2-WINDOWS

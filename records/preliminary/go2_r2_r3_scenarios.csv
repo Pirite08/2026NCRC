@@ -1,0 +1,8 @@
+scenario,r2,r3,delta,source_id
+forward,8.56,8.83,0.27,EV-R3
+omnidirectional,8.39,8.67,0.28,EV-R3
+rough_terrain,10.92,11.7,0.78,EV-R3
+slope,8.43,8.83,0.4,EV-R3
+stairs,6,8.43,2.43,EV-R3
+push_recovery,5.54,5.82,0.28,EV-R3
+domain_randomization,5.45,5.84,0.39,EV-R3

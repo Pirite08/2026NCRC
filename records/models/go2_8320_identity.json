@@ -1,0 +1,26 @@
+{
+  "robot": "Go2",
+  "selected_iteration": 8320,
+  "policy_size_bytes": 1159510,
+  "policy_sha256": "d3197f82a6ccbafb328c03aec7b3d434212b98936a663863b12c42c8e2f8117a",
+  "checkpoint_sha256": "2167e763f1dc0634064c56f26ecd7a3e0109d4ad0ecde756c48c6fcabdf5bcdf",
+  "input_dimension": 235,
+  "output_dimension": 12,
+  "parameter_count": 286604,
+  "archived_actor_tensor_equality": true,
+  "archived_equal_actor_tensors": 8,
+  "archived_policy_storage_scan": {
+    "storage_count": 8,
+    "float_count": 286604,
+    "nan_count": 0,
+    "inf_count": 0
+  },
+  "archived_policy_zip_crc_ok": true,
+  "verification_in_this_preparation": "Current size and SHA-256 rechecked; structure and tensor equality are archived audit results",
+  "source_id": "MODEL-GO2",
+  "limitations": [
+    "No model deserialization or inference during preparation.",
+    "Static identity is not official performance.",
+    "8320 candidate and R3 official88.12 are not the same documented policy."
+  ]
+}

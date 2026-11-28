@@ -1,0 +1,34 @@
+path,bytes,sha256,publication_status,description
+.gitignore,477,a83295105cd5741c0c9d2647e442e86e3dc9eda1102e4f83d646b0f7a51b468a,READY_TO_PUBLISH,저장소 소개·공개 범위·업로드 관리
+analysis/README.md,321,af39d79e4f40a86cfcfec036d0f945db1c362c851142881a4a5113f6b294dfc5,READY_TO_PUBLISH,대회 후 작성한 공개 기록 재계산 코드·안내
+analysis/summarize_results.py,2574,8921b81a4668e9080811ce8541422eb62a1d7e5bd221f8d8efbdfabb015979df,READY_TO_PUBLISH,대회 후 작성한 공개 기록 재계산 코드·안내
+assets/go2_training_windows.svg,21937,ac09aebfec8600dcb6cc3e8fbbc704f925afc4df5cee0b2bbaccc873324536be,READY_TO_PUBLISH,공개 수치로 새로 만든 그래프
+assets/official_scores.svg,8295,841dcbd2ee5c6e56557f6cfb93a1ebcfd5febdc9fdd171178645aa82d4e53244,READY_TO_PUBLISH,공개 수치로 새로 만든 그래프
+assets/practice_collections.svg,12133,d4428b69f22410b4e8c9e938dd67da3591312c5fc4c9f33d61313188b92f96cd,READY_TO_PUBLISH,공개 수치로 새로 만든 그래프
+configs/go2_8320_reward_weights.json,496,0dbb0538be1cbee9023605a43281cd2ad4cb079e641299fcad4447d23aeb436d,READY_TO_PUBLISH,선택한 보상 가중치 값; 전체 환경 코드 제외
+configs/h1_r072_reward_weights.json,785,ae8cbe565686a16ab403cc98303910b0fed930d35eecbf72cd02e63d1cb7c125,READY_TO_PUBLISH,선택한 보상 가중치 값; 전체 환경 코드 제외
+docs/01-project-and-contributions.md,1185,6216ddc81c4bbbec2c2457214604dddb28c1de214a0896394ad939dc037a16db,READY_TO_PUBLISH,과정·판단·결과·해석 범위를 설명하는 문서
+docs/02-experiment-process.md,3542,7a9b2692790bd4bdcefe0698be82fd670a1e2d4cb2593a381579f19b357a9322,READY_TO_PUBLISH,과정·판단·결과·해석 범위를 설명하는 문서
+docs/03-go2-checkpoint-selection.md,3589,c5eac16f358b18405351545cb1cc430a434cae51002f21b532da1c7926dbbafd,READY_TO_PUBLISH,과정·판단·결과·해석 범위를 설명하는 문서
+docs/04-h1-reward-tradeoffs.md,3411,539d92d79635fa6e8560e58fa8efacf03372aca600672890fd848d1b550d09e0,READY_TO_PUBLISH,과정·판단·결과·해석 범위를 설명하는 문서
+docs/05-practice-timing-and-routing.md,3541,566572949852e98f0cd24d4bc11aff5e02a9d09c0155f7d5940c39a2ff542c42,READY_TO_PUBLISH,과정·판단·결과·해석 범위를 설명하는 문서
+docs/06-evidence-and-reproducibility.md,4444,296d9d9716f731183e0bd2e2613fca4b9956c5b390dcd9bb134abb7a5b330b69,READY_TO_PUBLISH,과정·판단·결과·해석 범위를 설명하는 문서
+NOTICE.md,1286,777693fa6d541239a18802d479f9ed37918ebc002a6f90786a777783f72cb702,READY_TO_PUBLISH,저장소 소개·공개 범위·업로드 관리
+README.md,4129,b9eb0ad36a51712a13d99a282c90530c8ded59e4332cf0cf382fa2fb141d3eb4,READY_TO_PUBLISH,저장소 소개·공개 범위·업로드 관리
+records/models/go2_8320_identity.json,997,311858da8b2bdff5424f2bd1476e9510bca8c9d4cdf8bfe76ec4da3edf9336df,READY_TO_PUBLISH,원본에서 선별·전사한 수치 또는 식별 정보
+records/practice/collection_events.csv,1828,0e9faa49e65c4fc968883c59491956eb2f4d2195719124f3704b55c4bd294291,READY_TO_PUBLISH,원본에서 선별·전사한 수치 또는 식별 정보
+records/practice/controller_command_samples.csv,340,a81e9596515b1a40b0a36779d54014380218a65ee65cb9a2cbfbdf135f2a8df8,READY_TO_PUBLISH,원본에서 선별·전사한 수치 또는 식별 정보
+records/practice/run_summaries.csv,451,05070b04e02332ad9bb9e3a53488bcbed742110f3fa1dbb39ee7b27d34b7938a,READY_TO_PUBLISH,원본에서 선별·전사한 수치 또는 식별 정보
+records/preliminary/evaluation_history.csv,489,7e69a67172bc1188ad597b2b049b9e7d28a7a35f12ca6bfbca45a230fbf31e88,READY_TO_PUBLISH,원본에서 선별·전사한 수치 또는 식별 정보
+records/preliminary/go2_r2_r3_scenarios.csv,269,08b1d0d5ed7e106959a25bbc973f9a3cfd9129871590e5349c0c243ae77a6fdb,READY_TO_PUBLISH,원본에서 선별·전사한 수치 또는 식별 정보
+records/preliminary/team_score_snapshots.csv,311,e80fbca2dbe5fec5e49dd342dbfa00783155d948c068c98ca12f88dbafa425e7,READY_TO_PUBLISH,원본에서 선별·전사한 수치 또는 식별 정보
+records/source_register.csv,3030,4265a233130c0119238d35043abf5bc4ad13b72a401659156e73bbe90238f959,READY_TO_PUBLISH,원본에서 선별·전사한 수치 또는 식별 정보
+records/training/go2_7999_vs_8320.csv,673,ca14fcadb5a06d0e48a3b7f35e3f151dcdf9525c590a00213f6d31e718cd5779,READY_TO_PUBLISH,원본에서 선별·전사한 수치 또는 식별 정보
+records/training/go2_finals_r072_report.json,894,c9c9ba23eb5a6c081b3d05bf52a17868de048af77dd17e5a50825705f8272a9e,READY_TO_PUBLISH,원본에서 선별·전사한 수치 또는 식별 정보
+records/training/go2_selected_scalars.csv,19681,cfeb28b774a2bee295c51eed843a1f34f3b24fdf313652874d9e6126c0b7b3a8,READY_TO_PUBLISH,원본에서 선별·전사한 수치 또는 식별 정보
+records/training/h1_arms_ablation.csv,784,201f732957dce9c5a1c625bc75af427adc702e5d61e26838a83820905f3eb150,READY_TO_PUBLISH,원본에서 선별·전사한 수치 또는 식별 정보
+references/README.md,865,2d19468b71722b5b244033aba013a6150e19f96b047e905ef652d1c599d02602,READY_TO_PUBLISH,참고 자료 원문 링크; PDF 미포함
+strategies/h1_dual_insertion_99s.txt,707,c1d2238151220415a2794aef9837de991785caee3e278b0bd6fe18859e4a6e1a,READY_TO_PUBLISH,전략문 후보와 적용 여부 안내
+strategies/h1_fixed_order.txt,580,77fee9c66bfc12c5f10154efdfabfe544693b479b59155a82b724213ece0162a,READY_TO_PUBLISH,전략문 후보와 적용 여부 안내
+strategies/README.md,771,f16609568c23a651545cef2657fcc53e96122692332cabebfca9cee29be36c02,READY_TO_PUBLISH,전략문 후보와 적용 여부 안내
+templates/experiment_record.json,543,b20367873b015f61f429c836c9b73e9470380b9bd69c55d77cddde186b3c0a56,READY_TO_PUBLISH,미실행 실험 기록 양식

@@ -1,0 +1,5 @@
+run_id,sim_time_s,phase,forward_command_component,measured_linear_velocity,source_id
+practice_h1_99s_log,30,to_marker[ramp_01]+astar,1,,PR-H1-99
+practice_h1_99s_log,45,ramp_down[ramp_02],0.45,,PR-H1-99
+practice_h1_99s_log,65.1,box_climb_attempt[boxlong_02],0.15,,PR-H1-99
+practice_h1_99s_log,75.1,box_axis_align[on-box],0.35,,PR-H1-99

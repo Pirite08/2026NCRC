@@ -1,0 +1,3 @@
+run_id,robot,time_limit_sim_s,playback_speed,collected,total_cubes,score,falls,collisions,last_collection_sim_s,source_id,condition_provenance,run_date,evidence_status
+practice_h1_99s_log,H1,99,0.55,6,10,700,0,0,77.9,PR-H1-99,terminal_log,,log_transcription; original_not_in_bundle
+practice_h1_180s_screenshot,H1,180,1,10,10,1100,0,0,155.8,PR-H1-180,user_statement; robot_from_conversation_context,,screenshot_transcription; original_not_in_bundle

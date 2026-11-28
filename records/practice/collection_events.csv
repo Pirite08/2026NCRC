@@ -1,0 +1,17 @@
+run_id,collection_index,sim_time_s,practice_map_cube_id,points,cumulative_score,source_id,points_provenance
+practice_h1_99s_log,1,4.8,0,100,100,PR-H1-99,terminal_log_transcription
+practice_h1_99s_log,2,10.7,2,100,200,PR-H1-99,terminal_log_transcription
+practice_h1_99s_log,3,20.5,1,100,300,PR-H1-99,terminal_log_transcription
+practice_h1_99s_log,4,38.9,3,100,400,PR-H1-99,terminal_log_transcription
+practice_h1_99s_log,5,69.2,9,150,550,PR-H1-99,terminal_log_transcription
+practice_h1_99s_log,6,77.9,8,150,700,PR-H1-99,terminal_log_transcription
+practice_h1_180s_screenshot,1,4.8,0,100,100,PR-H1-180,reconstructed_from_terrain_and_prior_log_not_visible_per_cube_in_photo
+practice_h1_180s_screenshot,2,11.0,2,100,200,PR-H1-180,reconstructed_from_terrain_and_prior_log_not_visible_per_cube_in_photo
+practice_h1_180s_screenshot,3,21.1,1,100,300,PR-H1-180,reconstructed_from_terrain_and_prior_log_not_visible_per_cube_in_photo
+practice_h1_180s_screenshot,4,48.8,8,150,450,PR-H1-180,reconstructed_from_terrain_and_prior_log_not_visible_per_cube_in_photo
+practice_h1_180s_screenshot,5,58.8,9,150,600,PR-H1-180,reconstructed_from_terrain_and_prior_log_not_visible_per_cube_in_photo
+practice_h1_180s_screenshot,6,79.7,3,100,700,PR-H1-180,reconstructed_from_terrain_and_prior_log_not_visible_per_cube_in_photo
+practice_h1_180s_screenshot,7,115.1,7,100,800,PR-H1-180,reconstructed_from_terrain_and_prior_log_not_visible_per_cube_in_photo
+practice_h1_180s_screenshot,8,139.8,5,100,900,PR-H1-180,reconstructed_from_terrain_and_prior_log_not_visible_per_cube_in_photo
+practice_h1_180s_screenshot,9,144.7,6,100,1000,PR-H1-180,reconstructed_from_terrain_and_prior_log_not_visible_per_cube_in_photo
+practice_h1_180s_screenshot,10,155.8,4,100,1100,PR-H1-180,reconstructed_from_terrain_and_prior_log_not_visible_per_cube_in_photo

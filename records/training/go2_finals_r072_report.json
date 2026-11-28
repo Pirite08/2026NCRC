@@ -1,0 +1,22 @@
+{
+  "run_id": "20261029-003255-go2-finals-baseline",
+  "robot": "Go2",
+  "experiment_namespace": "2026-10-29/Go2/user-assigned-72",
+  "reported_iterations": 5000,
+  "reported_duration_hours": 4.55,
+  "reward_changes_relative_to_8320": 0,
+  "selected_checkpoint_iteration_reported": 700,
+  "selected_checkpoint_verified_from_model": false,
+  "best_reward_reported": 33.03,
+  "best_reward_iteration_reported": 715,
+  "terrain_level_reported": 6.15,
+  "last10_training_contact_termination_fraction_reported": 0.086,
+  "final_exploration_std_reported": 0.955,
+  "verification_status": "report_and_env_verified__events_models_video_pending",
+  "source_id": "TR-FINALS-GO2",
+  "limitations": [
+    "Report/env verified; raw events/models/video pending.",
+    "Selected700 and final5000 metrics refer to different training points.",
+    "Distinct from H1-72 on2026-10-04."
+  ]
+}

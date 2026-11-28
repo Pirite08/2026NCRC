@@ -1,0 +1,7 @@
+round,robot,received_date,simulation,design,report,total,source_id,date_semantics
+R1,H1,2026-09-09,55.65,20,9,84.65,EV-R1,received_or_snapshot_date
+R2,Go2,2026-09-10,53.29,19,10,82.29,EV-R2,received_or_snapshot_date
+R3,Go2,2026-09-18,58.12,20,10,88.12,EV-R3,received_or_snapshot_date
+R4,H1,2026-09-30,57.6,20,9,86.6,EV-R4,received_or_snapshot_date
+R5,H1,2026-10-08,58.13,20,10,88.13,EV-R5,received_or_snapshot_date
+R6,Go2,2026-10-14,58.43,20,9,87.43,EV-R6,received_or_snapshot_date

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "record_type": "template_not_executed",
+  "experiment_id": null,
+  "robot": null,
+  "phase": null,
+  "hypothesis": null,
+  "changed_parameter": null,
+  "before_value": null,
+  "after_value": null,
+  "iteration_range": null,
+  "selected_checkpoint_iteration": null,
+  "comparison_window": null,
+  "source_sha256": null,
+  "time_limit_sim_s": null,
+  "playback_speed": null,
+  "official_score": null,
+  "training_metrics": {},
+  "practice_result": null,
+  "limitations": [],
+  "decision": null
+}
